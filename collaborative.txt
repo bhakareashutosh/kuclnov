@@ -1,0 +1,13 @@
+Collaborative Git Practice
+
+Repository: kuclnov
+Contributor: Gayatri Ramne
+
+Topics:
+1. Git Clone
+2. Git Configuration
+3. File Creation
+4. Git Add
+5. Git Commit
+6. Git Push
+7. Pull and Collaboration
